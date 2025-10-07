@@ -1,0 +1,5 @@
+{
+  "name": "Nehal APK Sentinel",
+  "description": "An advanced web application that utilizes AI to analyze APK download links for potential security threats such as viruses, malware, and spyware, providing a comprehensive risk assessment.",
+  "requestFramePermissions": []
+}
